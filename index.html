@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ателье «Белошвейка» — Санкт-Петербург, ул. Ефимова, 3А</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,sans-serif;color:#1e1c21;background:#f8f6f9;line-height:1.55;-webkit-font-smoothing:antialiased}
+.c{max-width:1080px;margin:0 auto;padding:0 20px}
+header{background:rgba(248,246,249,.94);backdrop-filter:blur(12px);padding:16px 0;border-bottom:1px solid #e4dfe8;position:sticky;top:0;z-index:10}
+.hi{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.logo{font-family:Georgia,serif;font-size:21px;font-weight:700;color:#231b2b}.logo span{color:#854d6e;font-style:italic;font-weight:400}
+.nav-r{display:flex;align-items:center;gap:12px}
+.tel{color:#231b2b;text-decoration:none;font-weight:600;font-size:14px}
+.btn-sm{background:#231b2b;color:#fff;padding:9px 18px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600}
+.hero{padding:65px 0 75px;border-bottom:1px solid #e4dfe8;background:linear-gradient(180deg,#f0ebf3 0%,#f8f6f9 100%)}
+.hero-grid{display:grid;grid-template-columns:1.3fr .9fr;gap:35px;align-items:center}
+.tag{display:inline-block;background:#e6d9e8;color:#5e304c;padding:5px 12px;border-radius:4px;font-size:12px;font-weight:600;letter-spacing:.8px;text-transform:uppercase;margin-bottom:16px}
+.hero h1{font-family:Georgia,serif;font-size:37px;line-height:1.18;margin-bottom:16px;font-weight:400;color:#231b2b}
+.hero p{color:#585161;font-size:16px;margin-bottom:28px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:#231b2b;color:#f8f6f9;padding:15px 30px;border-radius:6px;text-decoration:none;font-weight:600;font-size:15px}
+.hero-card{background:#231b2b;color:#f8f6f9;padding:30px;border-radius:14px}
+.hero-card h3{font-family:Georgia,serif;font-size:21px;font-weight:400;margin-bottom:16px;color:#dfb6ce}
+.hc-row{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #362a42;font-size:14px}
+.hc-row span{color:#b4a9bf}
+section{padding:70px 0}
+h2{font-family:Georgia,serif;font-size:30px;margin-bottom:10px;font-weight:400;color:#231b2b}
+.sub{color:#625a6b;margin-bottom:38px;font-size:15px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+.card{background:#fff;padding:28px;border-radius:12px;border:1px solid #e4dfe8}
+.step{font-size:12px;font-weight:700;color:#854d6e;letter-spacing:1px;margin-bottom:8px;display:block}
+.card h3{font-size:18px;margin-bottom:8px;color:#231b2b}
+.card p{font-size:14px;color:#585161}
+.alt{background:#f0ebf3;border-top:1px solid #e4dfe8;border-bottom:1px solid #e4dfe8}
+.srv{background:#fff;padding:20px 24px;border-radius:10px;border:1px solid #e4dfe8;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.srv h4{font-size:16px;margin-bottom:3px}.srv span{font-size:13px;color:#625a6b}
+.price{font-weight:600;color:#231b2b;background:#f5f0f7;border:1px solid #e4dfe8;padding:6px 12px;border-radius:6px;white-space:nowrap;font-size:14px}
+.promo{background:#854d6e;color:#fff;border-radius:14px;padding:36px 32px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px}
+.promo h3{font-family:Georgia,serif;font-size:25px;font-weight:400;margin-bottom:6px}
+.promo p{color:#f7e8f1;font-size:15px}
+.btn-w{background:#fff;color:#231b2b;padding:14px 28px;border-radius:6px;text-decoration:none;font-weight:600;font-size:14px;white-space:nowrap}
+details{background:#fff;border:1px solid #e4dfe8;border-radius:10px;padding:18px 22px;margin-bottom:12px}
+summary{font-weight:600;font-size:16px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center}
+summary::after{content:'+';font-size:20px;color:#854d6e}
+details[open] summary::after{content:'−'}
+details p{margin-top:12px;font-size:14px;color:#585161;border-top:1px solid #f0ebf3;padding-top:12px}
+.stars{color:#854d6e;margin-bottom:10px;letter-spacing:2px}
+.foot-box{background:#231b2b;color:#f8f6f9;border-radius:16px;padding:48px 28px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.foot-box h2{color:#fff;margin-bottom:12px}
+.foot-box p{color:#b4a9bf;margin-bottom:8px;font-size:15px}
+footer{text-align:center;padding:26px;font-size:13px;color:#736a7d}
+@media(max-width:768px){.hero-grid,.foot-box{grid-template-columns:1fr}.hero h1{font-size:30px}.tel{display:none}}
+</style>
+</head>
+<body>
+<header><div class="c hi"><div class="logo">Ателье <span>«Белошвейка»</span></div><div class="nav-r"><a href="tel:+79811037764" class="tel">+7 (981) 103-77-64</a><a href="tel:+79811037764" class="btn-sm">Позвонить</a></div></div></header>
+<div class="hero"><div class="c hero-grid"><div><div class="tag">Санкт-Петербург • м. Сенная площадь</div><h1>Ателье по ремонту и пошиву одежды «Белошвейка»</h1><p>Индивидуальный пошив пальто, платьев и костюмов, безупречная посадка по фигуре и бережная реставрация одежды на ул. Ефимова, 3А.</p><a href="tel:+79811037764" class="btn">Узнать стоимость по телефону →</a></div><div class="hero-card"><h3>Информация об ателье</h3><div class="hc-row"><span>Рейтинг Яндекс</span><b>★ 5.0 (20 отзывов)</b></div><div class="hc-row"><span>Адрес</span><b>СПб, ул. Ефимова, 3А</b></div><div class="hc-row"><span>Метро рядом</span><b>Сенная / Садовая / Спасская</b></div><div class="hc-row" style="border:none"><span>Консультация</span><b>Бесплатно по телефону</b></div></div></div></div>
+<section><div class="c"><h2>Услуги и ориентировочные цены</h2><p class="sub">Внимание к каждой строчке, помощь в подборе ткани и идеальная посадка</p><div class="grid2"><div class="srv"><div><h4>Индивидуальный пошив пальто и платьев</h4><span>Пошив по вашим меркам и эскизам любой сложности</span></div><div class="price">от 4 500 ₽</div></div><div class="srv"><div><h4>Подгонка одежды по фигуре</h4><span>Коррекция посадки пиджаков, брюк, юбок и платьев</span></div><div class="price">от 1 000 ₽</div></div><div class="srv"><div><h4>Подшив брюк, джинсов и юбок</h4><span>Укорачивание с сохранением фабричного шва</span></div><div class="price">от 600 ₽</div></div><div class="srv"><div><h4>Замена молний и фурнитуры</h4><span>В верхней одежде, куртках, пальто, брюках и сумках</span></div><div class="price">от 700 ₽</div></div><div class="srv"><div><h4>Реставрация и ремонт верхней одежды</h4><span>Замена подклада, штопка, работа с кашемиром и шерстью</span></div><div class="price">от 1 500 ₽</div></div><div class="srv"><div><h4>Пошив и подшив штор</h4><span>Обработка края портьер и тюля, пришив шторной ленты</span></div><div class="price">от 1 500 ₽</div></div></div></div></section>
+<section style="padding-top:0"><div class="c"><div class="promo"><div><h3>Бесплатная консультация мастера</h3><p>Позвоните нам перед визитом — подскажем расход ткани, стоимость и сроки пошива</p></div><a href="tel:+79811037764" class="btn-w">Позвонить мастеру</a></div></div></section>
+<section class="alt"><div class="c"><h2>Как мы работаем</h2><p class="sub">Персональный подход от первой примерки до готового изделия</p><div class="grid3"><div class="card"><span class="step">ШАГ 01</span><h3>Консультация и замеры</h3><p>Обсуждаем фасон, рассчитываем точный расход материала и фиксируем стоимость работы.</p></div><div class="card"><span class="step">ШАГ 02</span><h3>Раскрой и примерки</h3><p>Аккуратно кроим и проводим примерки, добиваясь безупречной посадки по вашей фигуре.</p></div><div class="card"><span class="step">ШАГ 03</span><h3>Готовое изделие</h3><p>Вы проверяете качество каждой строчки в ателье и забираете готовую вещь.</p></div></div></div></section>
+<section><div class="c"><h2>Частые вопросы клиентов</h2><p class="sub">Нажмите на вопрос, чтобы раскрыть ответ</p><details><summary>Помогаете ли вы рассчитать количество ткани перед покупкой?</summary><p>Да, позвоните нам или загляните на консультацию перед покупкой материала — мастер точно рассчитает метраж под выбранный фасон пальто или платья.</p></details><details><summary>Можно ли сделать срочный мелкий ремонт?</summary><p>Да, при наличии свободного времени у мастера выполняем укорачивание брюк, замену бегунка или мелкую штопку в кратчайшие сроки.</p></details><details><summary>Работаете ли вы с деликатными и плотными тканями?</summary><p>Да, мы профессионально шьем и реставрируем изделия из пальтовой шерсти, кашемира, шелка, костюмных тканей и трикотажа.</p></details></div></section>
+<section style="padding-top:0"><div class="c"><h2>Отзывы жителей Санкт-Петербурга</h2><p class="sub">Оценка 5.0 на Яндекс Картах</p><div class="grid3"><div class="card"><div class="stars">★★★★★</div><p>«Замечательное ателье рядом с Сенной! Ремонт и пошив одежды выполняют на ура, очень внимательный и опытный мастер.»</p><br><b>Анна В. • Яндекс Карты</b></div><div class="card"><div class="stars">★★★★★</div><p>«Обращалась по поводу пошива пальто из своего материала — подсказали по количеству ткани и сшили просто идеально!»</p><br><b>Елена С. • Яндекс Карты</b></div><div class="card"><div class="stars">★★★★★</div><p>«Отдавала подгонять деловой костюм по фигуре и менять молнию на пуховике. Сделали аккуратно и точно в срок. Рекомендую!»</p><br><b>Мария Д. • Яндекс Карты</b></div></div></div></section>
